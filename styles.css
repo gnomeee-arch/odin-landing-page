@@ -1,0 +1,12 @@
+.container {
+    height: 470px;
+    background: #1F2937;
+    border: 10px solid #1F2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    outline: 3px solid white;
+
+}
+
